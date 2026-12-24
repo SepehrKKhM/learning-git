@@ -1,2 +1,2 @@
 # learning-git
-Trying to learn git and git hub.
+Trying to learn Git and GitHub.
